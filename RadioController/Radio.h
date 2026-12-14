@@ -23,7 +23,7 @@
 
 // RADIO
 const byte address[] = "1Node";
-RF24 radio(9, 10); // CE, CSN (SPI SS)
+RF24 radio(9, 10); // CE (used to control rx/tx mode), CSN (SPI SS)
 
 struct dataStruct {
   byte inputOne;
