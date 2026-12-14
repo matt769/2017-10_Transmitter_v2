@@ -314,7 +314,7 @@ void writeIntegerToEeprom(int address, int data){
 
 int readIntegerFromEeprom(int address){
   byte high = EEPROM.read(address);
-  byte low = EEPROM.read(address);
+  byte low = EEPROM.read(address+1);
   int result=word(high,low);
   return result;
 }
